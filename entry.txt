@@ -1,0 +1,3 @@
+Badge: a round gold seal with a compass at its centre, "AGENTQUEST • BNB CHAIN" around the rim, and a "VERIFIED AGENT" ribbon across it.
+Streak: a strip of 7 day cells in a row — every checked-in day stamped gold, today glowing, labelled "7-DAY STREAK".
+Growth idea: Turn every 7-day check-in streak into a one-tap shareable Passport Stamp card that links straight to minting the badge, so each daily check-in becomes a referral.
